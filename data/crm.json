@@ -1,5 +1,5 @@
 {
-  "fetched_at": "30.11.2026, 18:03",
+  "fetched_at": "01.12.2026, 13:43",
   "total_leads": 1214,
   "matched_by_ad": 573,
   "matched_by_campaign": 6,
@@ -13283,7 +13283,7 @@
     {
       "deal_id": "28477611",
       "created_at": "2026-08-13 17:10:00",
-      "stage": "Отложено",
+      "stage": "Закрыто и не реализовано/спам",
       "country": "Беларусь",
       "qualified": true,
       "ad_id": null,
