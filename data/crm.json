@@ -1,5 +1,5 @@
 {
-  "fetched_at": "18.12.2026, 03:38",
+  "fetched_at": "18.12.2026, 11:53",
   "total_leads": 1214,
   "matched_by_ad": 573,
   "matched_by_campaign": 6,
@@ -1715,7 +1715,7 @@
     {
       "deal_id": "28339941",
       "created_at": "2026-07-04 11:25:00",
-      "stage": "Отложено",
+      "stage": "Закрыто и не реализовано/спам",
       "country": "Швейцария",
       "qualified": true,
       "ad_id": "120241670507460775",
@@ -2723,7 +2723,7 @@
     {
       "deal_id": "28300007",
       "created_at": "2026-06-25 21:51:00",
-      "stage": "Отложено",
+      "stage": "Закрыто и не реализовано/спам",
       "country": "Германия",
       "qualified": true,
       "ad_id": null,
